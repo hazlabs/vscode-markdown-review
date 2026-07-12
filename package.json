@@ -1,5 +1,5 @@
 {
-  "name": "markdown-review",
+  "name": "markdown-inline-review",
   "displayName": "Markdown Review — Inline Comments to Copilot",
   "description": "Review markdown in preview mode: select text, leave inline comments, then submit them all to Copilot to apply the edits for you.",
   "version": "0.1.0",
