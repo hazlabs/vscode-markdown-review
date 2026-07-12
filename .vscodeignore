@@ -1,0 +1,10 @@
+.vscode/**
+.claude/**
+src/**
+out/**/*.map
+node_modules/@types/**
+node_modules/typescript/**
+tsconfig.json
+sample.md
+.gitignore
+**/*.vsix

@@ -1,0 +1,79 @@
+{
+  "name": "markdown-review",
+  "displayName": "Markdown Review — Inline Comments to Copilot",
+  "description": "Review markdown in preview mode: select text, leave inline comments, then submit them all to Copilot to apply the edits for you.",
+  "version": "0.1.0",
+  "publisher": "YOUR-PUBLISHER-ID",
+  "license": "MIT",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "AI",
+    "Other"
+  ],
+  "keywords": [
+    "markdown",
+    "review",
+    "inline comments",
+    "preview",
+    "copilot",
+    "annotate",
+    "feedback",
+    "proofread"
+  ],
+  "activationEvents": [
+    "onLanguage:markdown"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "markdownReview.openPreview",
+        "title": "Markdown Review: Open Preview with Comments",
+        "icon": "$(comment-discussion)"
+      },
+      {
+        "command": "markdownReview.submitToCopilot",
+        "title": "Markdown Review: Submit Comments to Copilot"
+      },
+      {
+        "command": "markdownReview.clearComments",
+        "title": "Markdown Review: Clear All Comments for This File"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "markdownReview.openPreview",
+          "when": "editorLangId == markdown",
+          "group": "navigation"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "markdownReview.submitToCopilot",
+          "when": "editorLangId == markdown"
+        },
+        {
+          "command": "markdownReview.clearComments",
+          "when": "editorLangId == markdown"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "dependencies": {
+    "markdown-it": "^14.1.0"
+  },
+  "devDependencies": {
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.90.0",
+    "typescript": "^5.5.0"
+  }
+}
