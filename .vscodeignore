@@ -1,5 +1,6 @@
 .vscode/**
 .claude/**
+hzlabs-logo/**
 src/**
 out/**/*.map
 node_modules/@types/**
